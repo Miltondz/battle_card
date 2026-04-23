@@ -1,0 +1,3 @@
+- [Fixed Card Node Access Issues](user_fixed_card_nodes.md) — Replaced %NodeName accessors with explicit $ paths in Card.gd to resolve "Node not found" errors
+- [Added Loot System](user_added_loot_system.md) — Implemented LootManager autoload, LootDisplay UI, and integrated loot dropping when cards are played
+- [Fixed Card Visual Issues](user_fixed_card_visuals.md) — Resolved overlapping stats, hover issues, P2 card interactivity, and anchor conflicts
